@@ -1,0 +1,13 @@
+gradio
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+langchain-text-splitters
+langchain-classic
+chromadb
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
